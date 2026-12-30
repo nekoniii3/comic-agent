@@ -60,6 +60,10 @@
             border-style: solid;
             border-color: #000 transparent;
         }
+        /* スムーズなアニメーション用カスタムスタイル */
+        .slide-transition {
+            transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+        }
     </style>
     <script>
         // 広告結果確認用
@@ -133,15 +137,9 @@
                 <p class="text-xl font-bold mb-6 text-slate-800">
                     商品・サービスの魅力をSNSで拡散されやすい漫画コンテンツへ。<br>ネコにいさんチャンネルがサポート致します！
                 </p>
-                <!-- <p class="text-3xl font-bold mb-8 text-slate-800 text-center">
+                <!-- <div class="bg-gradient-to-r text-3xl from-sky-400 via-blue-500 to-sky-400 text-white font-bold px-6 py-3 rounded-xl shadow-lg shadow-indigo-600/30 text-center tracking-wider transition duration-200">
                     無料モニター募集中！
-                </p> -->
-                <!-- <p class="block text-center text-3xl bg-indigo-600 text-white font-bold py-3 px-4 rounded-xl shadow-lg shadow-indigo-600/30 transition duration-200">
-                    無料モニター募集中！
-                </p> -->
-                <div class="bg-gradient-to-r text-3xl from-sky-400 via-blue-500 to-sky-400 text-white font-bold px-6 py-3 rounded-xl shadow-lg shadow-indigo-600/30 text-center tracking-wider transition duration-200">
-                    無料モニター募集中！
-                </div>
+                </div> -->
                 
             </div>
             <div class="comic-border bg-white md:ml-32 p-3 rotate-2 max-w-md">
@@ -184,20 +182,179 @@
 
     <!-- Workflow Section -->
     <section id="workflow" class="py-20 mt-20 text-center">
-        <div class="container mx-auto px-4">
-            <h2 class="text-3xl md:text-4xl font-bold leading-normal underline decoration-yellow-400 decoration-8 underline-offset-[-2px] mb-16">そんなお悩みを解決します！</h2>
-        </div>
-        <div class="flex items-center justify-center">
-            <img class="md:w-1/2" src="./img/sample.jpg">
-        </div>
-        <span class="text-lg md:text-xl font-bold py-4"><br/>名刺作成アプリでの制作例</span>
-        <span class="text-lg md:text-xl font-bold"><br/>※これは架空のアプリで実在しません</span>
+      <div class="container mx-auto px-4">
+          <h2 class="text-3xl md:text-4xl font-bold leading-normal underline decoration-yellow-400 decoration-8 underline-offset-[-2px] mb-16">そんなお悩みを解決します！</h2>
+      </div>
+      <div class="container mx-auto px-4">
+          <h3 class="text-2xl md:text-3xl font-bold leading-normal mb-10"><a class="underline" href="https://pikott.com" target="_blank">Pikkot様</a>に制作した事例です（表紙+20コマ）</h3>
+      </div>
+      <!-- スライドショーメインコンテナ -->
+      <main class="w-full max-w-xl mx-auto bg-blue-100/80 rounded-2xl p-2 mb-10 sm:p-2 shadow-2xl border border-slate-100/50 backdrop-blur-sm">
+          
+          <!-- スライド表示エリア -->
+          <div class="relative overflow-hidden rounded-xl aspect-[1/1] group select-none" id="carousel-container">
+              
+              <!-- トラック（横並びの画像） -->
+              <div id="carousel-track" class="flex h-full slide-transition">
+                  
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/0表紙.jpg" 
+                          alt="表紙" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/1コマ.jpg" 
+                          alt="1ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/2コマ.jpg" 
+                          alt="2ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/3コマ.jpg" 
+                          alt="3ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/4コマ.jpg" 
+                          alt="4ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/5コマ.jpg" 
+                          alt="5ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/6コマ.jpg" 
+                          alt="6ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/7コマ.jpg" 
+                          alt="7ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/8コマ.jpg" 
+                          alt="8ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/9コマ.jpg" 
+                          alt="9ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/10コマ.jpg" 
+                          alt="10ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/11コマ.jpg" 
+                          alt="11ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/12コマ.jpg" 
+                          alt="12ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/13コマ.jpg" 
+                          alt="13ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/14コマ.jpg" 
+                          alt="14ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/15コマ.jpg" 
+                          alt="15ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/16コマ.jpg" 
+                          alt="16ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/17コマ.jpg" 
+                          alt="17ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/18コマ.jpg" 
+                          alt="18ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/19コマ.jpg" 
+                          alt="19ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+                  <div class="min-w-full h-full relative flex items-center justify-center bg-slate-900">
+                      <img src="./img/20コマ.jpg" 
+                          alt="20ページ" 
+                          class="w-full h-full object-cover"
+                          onerror="this.src='https://placehold.co/1200x675/1e293b/ffffff?text=Image+1+Load+Error'">
+                  </div>
+              </div>
+
+              <!-- 前へボタン（左矢印） -->
+              <button id="prev-btn" 
+                      aria-label="前の画像へ"
+                      class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-10 sm:h-10 flex items-center justify-center rounded-full bg-slate-900/60 hover:bg-slate-900/90 text-white backdrop-blur-sm transition border border-white/20 hover:scale-105 active:scale-95 focus:outline-none focus:ring-2">
+                  <i class="fa-solid fa-chevron-left text-lg sm:text-xl"></i>
+              </button>
+
+              <!-- 次へボタン（右矢印） -->
+              <button id="next-btn" 
+                      aria-label="次の画像へ"
+                      class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-10 sm:h-10 flex items-center justify-center rounded-full bg-slate-900/60 hover:bg-slate-900/90 text-white backdrop-blur-sm transition border border-white/20 hover:scale-105 active:scale-95 focus:outline-none focus:ring-2">
+                  <i class="fa-solid fa-chevron-right text-lg sm:text-xl"></i>
+              </button>
+
+              <!-- カウンター表示 -->
+              <div class="absolute top-3 right-3 bg-slate-900/70 backdrop-blur-sm text-xs font-semibold px-2.5 py-1 rounded-full border border-white/10 text-slate-200">
+                  <span id="current-slide-num">1</span> / 21
+              </div>
+          </div>
+      </main>
+
+      <span class="text-xl md:text-2xl font-bold"><br/>※PikkotはスマホをかざすだけでSNSページなどが開ける</span>
+      <span class="text-xl md:text-2xl font-bold"><br/>3Dプリンタを利用したNFCタグです</span>
     </section>
 
-    <section id="workflow" class="py-20 text-center">
+    <section id="workflow" class="py-20 text-center mb-10">
         <div class="container mx-auto px-4">
-            <h2 class="text-3xl md:text-4xl font-bold leading-relaxed mb-16">当チャンネルオリジナルの<span class="max-md:hidden"><br></span><span class="text-orange-500">次世代キャラクター</span>による漫画で”ありがち”から脱却！</h2>
-        </div>
+            <h2 class="text-3xl md:text-4xl font-bold">当チャンネルオリジナルの<span class="text-orange-500">次世代キャラクター</span></h2>
+            <h2 class="text-3xl md:text-4xl font-bold mt-2">なので新しい製品にもマッチします！</h2>
+          </div>
     </section>
     <section id="workflow" class="flex items-center justify-center bg-amber-200 p-20 m-0">
       <div class="relative inline-block">
@@ -274,29 +431,28 @@
     </section>
     
     <!-- Workflow Section -->
-    <section id="apply" class="py-10 mt-24">
+    <section id="apply" class="py-10 mt-20">
       <div class="container mx-auto px-4">
-          <h2 class="text-3xl font-bold text-center">立ち上げ間もないため現在モニター募集中です！</h2>
+          <h2 class="text-3xl font-bold text-center">お見積もりだけでもぜひご相談ください！</h2>
           <div class="flex justify-center my-8">
             <button
               type="button"
               id="apply"
               class="md:w-1/6 bg-orange-500 hover:bg-red-600 text-white font-bold p-4 rounded-xl shadow-lg transition duration-200"
-              onclick="location.href='https://monitor-apply.vercel.app'; applyLog()"
+              onclick="location.href='https://crowdworks.jp/public/employees/7267614'; applyLog()"
             >
-              モニターご応募はこちら
+              ご相談はこちら
             </button>
           </div>
-          <h4 class="text-xl font-bold text-center mt-4">※無料で漫画をご制作しますが下記にご留意ください</h4>
+          <h4 class="text-xl font-bold text-center mx-auto max-w-3xl my-12">※基本的にはクラウドソーシングサイトを経由を頂きたいですが、もし難しければ<a class="underline" href="https://nekonii-contactform.vercel.app" target="_blank">お問い合わせフォーム</a>からご相談ください。</h4>
       </div>
     </section>
 
     <!-- CTA Section -->
-    <section id="contact" class="py-8 mb-4">
+    <!-- <section id="contact" class="py-8 mb-4">
         <div class="container mx-auto px-2 max-w-5xl">
             <div class="bg-slate-900 text-white p-8 md:p-12  rounded-[2rem] text-center">
                 <h2 class="text-3xl font-bold mb-6">ご留意頂きたい点</h2>
-                <!-- <p class="mb-10 text-slate-300">貴社の商品に最適な漫画の構成と見積もりを、<br class="hidden sm:block">無料でご提案いたします。</p> -->
                 <div class="text-xl leading-normal md:leading-loose mb-2">
                   <div>・制作した作品は当チャンネルのSNSや広告ページ等に事例として掲載させて頂きます。</div>
                   <div>・制作した作品の著作権はイラストレーター様のものとなります。<br>（広告などの申告された用途にご利用下さい。改変・二次使用はご遠慮下さい。）</div>
@@ -304,14 +460,14 @@
                 </div>
             </div>
         </div>
-    </section>
+    </section> -->
 
-    <div class="text-lg text-center px-4 mb-16">
+    <!-- <div class="text-lg text-center px-4 mb-16">
       本件に関してお問い合わせは<a href="https://nekonii-contactform.vercel.app">こちら</a>
-    </div>
+    </div> -->
 
     <!-- Footer -->
-    <footer class="py-8 bg-slate-100 border-t border-slate-200">
+    <footer class="py-8 bg-slate-100 border-t border-slate-200 mt-8">
 
         <div class="text-center" style="font-size: 1.5em;">
           <a class="fa-stack" href="https://www.youtube.com/@nekoniisan" target="_blank">
@@ -349,6 +505,102 @@
         });
         document.querySelectorAll("#apply").forEach(el => {
             observer.observe(el);
+        });
+    </script>
+    <!-- スライドショー機能のスクリプト -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 要素の取得
+            const track = document.getElementById('carousel-track');
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const dots = document.querySelectorAll('.dot-btn');
+            const currentNumEl = document.getElementById('current-slide-num');
+            const container = document.getElementById('carousel-container');
+
+            const totalSlides = 21;
+            let currentIndex = 0;
+
+            // スライドの更新処理
+            function updateSlide(index) {
+                // インデックスの境界値判定（ループ処理）
+                if (index < 0) {
+                    currentIndex = totalSlides - 1;
+                } else if (index >= totalSlides) {
+                    currentIndex = 0;
+                } else {
+                    currentIndex = index;
+                }
+
+                // トラックの位置を変更（横にスライド）
+                const translateVal = -currentIndex * 100;
+                track.style.transform = `translateX(${translateVal}%)`;
+
+                // カウンター表示の更新
+                currentNumEl.textContent = currentIndex + 1;
+
+                // ドット（インジケーター）の表示更新
+                dots.forEach((dot, idx) => {
+                    if (idx === currentIndex) {
+                        dot.classList.remove('bg-slate-600', 'hover:bg-slate-400');
+                        dot.classList.add('bg-sky-400', 'w-6'); // アクティブ時は長さを変える
+                    } else {
+                        dot.classList.remove('bg-sky-400', 'w-6');
+                        dot.classList.add('bg-slate-600', 'hover:bg-slate-400', 'w-3');
+                    }
+                });
+            }
+
+            // 次へボタンクリック
+            nextBtn.addEventListener('click', () => {
+                updateSlide(currentIndex + 1);
+            });
+
+            // 前へボタンクリック
+            prevBtn.addEventListener('click', () => {
+                updateSlide(currentIndex - 1);
+            });
+
+            // ドットのクリックイベント設定
+            dots.forEach(dot => {
+                dot.addEventListener('click', (e) => {
+                    const targetIndex = parseInt(e.target.getAttribute('data-index'));
+                    updateSlide(targetIndex);
+                });
+            });
+
+            // キーボード操作（左右矢印キーで操作）
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowLeft') {
+                    updateSlide(currentIndex - 1);
+                } else if (e.key === 'ArrowRight') {
+                    updateSlide(currentIndex + 1);
+                }
+            });
+
+            // スマホ用タッチスワイプ対応
+            let startX = 0;
+            let endX = 0;
+
+            container.addEventListener('touchstart', (e) => {
+                startX = e.touches[0].clientX;
+            }, { passive: true });
+
+            container.addEventListener('touchend', (e) => {
+                endX = e.changedTouches[0].clientX;
+                handleSwipe();
+            }, { passive: true });
+
+            function handleSwipe() {
+                const threshold = 40; // スワイプ検知の最小移動距離
+                if (startX - endX > threshold) {
+                    // 左へスワイプ -> 次へ
+                    updateSlide(currentIndex + 1);
+                } else if (endX - startX > threshold) {
+                    // 右へスワイプ -> 前へ
+                    updateSlide(currentIndex - 1);
+                }
+            }
         });
     </script>
 </body>
